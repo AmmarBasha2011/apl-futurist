@@ -1,20 +1,20 @@
 {
-  "name": "futurist",
-  "package": "futurist",
-  "version": "1.0.0",
-  "title": "مكتبة futurist — مكتبة futurist للغة APL للغة APL",
-  "description": "مكتبة futurist للغة APL. كلمات عربية للغة APL تلف حزمة futurist.",
-  "entry": "futurist_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "futurist"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "futurist"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-futurist"
+ "name": "futurist",
+ "package": "futurist",
+ "version": "1.0.0",
+ "title": "مكتبة futurist للغة APL",
+ "description": "مكتبة futurist للغة APL. كلمات عربية للغة APL تلف حزمة futurist.",
+ "entry": "futurist_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "futurist"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "futurist"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-futurist"
 }
