@@ -3,7 +3,7 @@
  "package": "futurist",
  "version": "1.0.0",
  "title": "مكتبة futurist للغة APL",
- "description": "مكتبة futurist للغة APL. كلمات عربية للغة APL تلف حزمة futurist.",
+ "description": "مهام دورية ومستقبليات محسّنة بأسماء عربية: العامل الدوري وجدولته.",
  "entry": "futurist_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
